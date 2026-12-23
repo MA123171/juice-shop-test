@@ -1,0 +1,5 @@
+[
+  {"name": "correct_password", "registered": true, "password": "Example123!", "status": 200},
+  {"name": "wrong_password", "registered": true, "password": "WrongPassword123!", "status": 401},
+  {"name": "unregistered_email", "registered": false, "password": "Example123!", "status": 401}
+]
